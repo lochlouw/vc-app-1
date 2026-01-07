@@ -1,0 +1,49 @@
+{
+  "name": "@cap-js/grpc",
+  "version": "1.0.0",
+  "description": "CDS plugin providing gRPC support for SAP Cloud Application Programming Model",
+  "main": "grpc-cds-plugin.js",
+  "scripts": {
+    "test": "jest",
+    "example": "cd example-grpc && cds watch"
+  },
+  "keywords": [
+    "cap",
+    "cds",
+    "grpc",
+    "protocol-buffers",
+    "protobuf",
+    "microservices",
+    "rpc",
+    "plugin",
+    "sap"
+  ],
+  "author": "",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.10.0",
+    "@grpc/proto-loader": "^0.7.13"
+  },
+  "peerDependencies": {
+    "@sap/cds": ">=8.0.0"
+  },
+  "devDependencies": {
+    "@sap/cds": "^8.0.0",
+    "jest": "^29.7.0"
+  },
+  "cds": {
+    "requires": {
+      "kinds": {
+        "grpc-server": {
+          "impl": "@cap-js/grpc/lib/GrpcServerService"
+        },
+        "grpc-client": {
+          "impl": "@cap-js/grpc/lib/GrpcClientService"
+        }
+      }
+    }
+  }
+}

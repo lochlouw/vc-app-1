@@ -1,0 +1,5 @@
+ID,title,author,price,stock,isbn
+b1e9c8a7-5f3d-4c2b-a1e0-9d8c7b6a5f4e,The Pragmatic Programmer,Andrew Hunt,45.99,10,978-0135957059
+c2f0d9b8-6g4e-5d3c-b2f1-0e9d8c7b6a5f,Clean Code,Robert Martin,42.50,15,978-0132350884
+d3g1e0c9-7h5f-6e4d-c3g2-1f0e9d8c7b6a,Design Patterns,Gang of Four,54.99,8,978-0201633610
+e4h2f1d0-8i6g-7f5e-d4h3-2g1f0e9d8c7b,Refactoring,Martin Fowler,49.99,12,978-0134757599

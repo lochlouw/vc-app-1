@@ -1,0 +1,32 @@
+{
+  "name": "grpc-example",
+  "version": "1.0.0",
+  "description": "Example CAP application with gRPC support",
+  "scripts": {
+    "start": "cds run",
+    "watch": "cds watch"
+  },
+  "dependencies": {
+    "@cap-js/grpc": "file:..",
+    "@sap/cds": "^8.0.0",
+    "express": "^4.18.2"
+  },
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlite",
+        "credentials": {
+          "database": ":memory:"
+        }
+      },
+      "grpc-server": {
+        "kind": "grpc-server",
+        "port": 50051,
+        "host": "0.0.0.0",
+        "autoGenerate": true,
+        "protoPath": "./proto",
+        "packageName": "bookshop.services"
+      }
+    }
+  }
+}

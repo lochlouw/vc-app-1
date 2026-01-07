@@ -1,0 +1,5 @@
+node_modules/
+proto/
+*.db
+.cds-services.json
+gen/
