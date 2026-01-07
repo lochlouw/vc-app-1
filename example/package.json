@@ -1,0 +1,25 @@
+{
+  "name": "sqlitecloud-cap-example",
+  "version": "1.0.0",
+  "description": "Example CAP application using SQLite Cloud",
+  "scripts": {
+    "start": "cds serve",
+    "deploy": "cds deploy"
+  },
+  "dependencies": {
+    "@cap-js/sqlitecloud": "file:..",
+    "@sap/cds": "^8.0.0",
+    "@sqlitecloud/drivers": "^2.0.0",
+    "express": "^4.18.0"
+  },
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlitecloud",
+        "credentials": {
+          "url": "sqlitecloud://user:password@host.sqlitecloud.io:8860/database.db"
+        }
+      }
+    }
+  }
+}

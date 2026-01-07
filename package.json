@@ -1,0 +1,35 @@
+{
+  "name": "@cap-js/sqlitecloud",
+  "version": "1.0.0",
+  "description": "CDS plugin providing SQLite Cloud database support for CAP",
+  "main": "cds-plugin.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "cap",
+    "cds",
+    "database",
+    "sqlitecloud",
+    "sqlite",
+    "cloud",
+    "plugin"
+  ],
+  "author": "",
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@sqlitecloud/drivers": "^2.0.0"
+  },
+  "cds": {
+    "requires": {
+      "kinds": {
+        "sqlitecloud": {
+          "impl": "@cap-js/sqlitecloud"
+        }
+      }
+    }
+  }
+}
